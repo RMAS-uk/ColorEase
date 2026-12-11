@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ColorEase</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="picker">
+    <header class="bar">
+      <h1>ColorEase</h1>
+      <div class="actions">
+        <button id="edit" class="ghost" type="button">Edit colours</button>
+        <button id="toggle" class="toggle" type="button">On</button>
+      </div>
+    </header>
+
+    <section>
+      <h2>Recent</h2>
+      <div id="recent" class="grid recent"></div>
+    </section>
+
+    <section>
+      <div id="presets"></div>
+    </section>
+
+    <div id="editbar" class="editbar" hidden>
+      <button id="add" type="button" class="ghost">+ Add colour</button>
+      <button id="reset" type="button" class="ghost danger">Reset to default</button>
+      <input id="colorInput" type="color" value="#FBF3C0" tabindex="-1" />
+    </div>
+
+    <footer class="bar">
+      <label for="alpha">Strength</label>
+      <input id="alpha" type="range" min="5" max="70" step="1" value="28" />
+      <output id="alpha-value">28%</output>
+    </footer>
+
+    <p class="hint">Ctrl+Alt+C opens this window. Overlay stays click-through.</p>
+
+    <script src="picker.js"></script>
+  </body>
+</html>

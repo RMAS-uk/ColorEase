@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Core permissions for the picker and the overlay windows.",
+  "windows": ["picker", "overlay"],
+  "permissions": ["core:default"]
+}
